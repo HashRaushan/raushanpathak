@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="8" fill="#0A0A0A"/>
+  <text x="30" y="42" font-family="'Arial Black','Archivo',Helvetica,sans-serif" font-size="26" font-weight="900" text-anchor="middle" fill="#F2EDE4">RP</text>
+  <circle cx="52" cy="42" r="4" fill="#E8FF17"/>
+</svg>

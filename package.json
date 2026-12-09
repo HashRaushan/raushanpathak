@@ -1,0 +1,14 @@
+{
+  "name": "raushanpathak-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Raushan Kumar Pathak — portfolio. Hand-built static site: Onest, warm greige design system, custom TypeScript animation engine (springs, canvas physics, sticky-pinned sections).",
+  "scripts": {
+    "build": "bun build src/main.ts --outfile js/app.js --minify",
+    "watch": "bun build src/main.ts --outfile js/app.js --watch"
+  },
+  "devDependencies": {
+    "bun-types": "latest",
+    "typescript": "^5"
+  }
+}

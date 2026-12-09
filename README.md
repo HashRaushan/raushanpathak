@@ -4,8 +4,6 @@
 
 The portfolio of **Raushan Kumar Pathak** — MBA student at Lovely Professional University specialising in Marketing as my major and Operations as my minor. Six months of site leadership on the BWSSB project in Bengaluru, projects in WACC estimation, dividend-policy and financial-inclusion research, and 21 certifications.
 
-A warm, tactile, single-page site in the editorial spirit of therishithakor.com: greige paper and charcoal dark mode, one arched door per project, and physics where it counts.
-
 Every fact, number and sentence of content on this site is taken directly from the original portfolio (https://hashraushan.github.io/RAUSHAN-PORTFOLIO/) — nothing is invented and nothing is decorated. The design is new; the content is Raushan's own.
 
 ## What's inside
